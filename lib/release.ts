@@ -109,10 +109,10 @@ export interface AndroidRelease {
 export const ANDROID_RELEASE: AndroidRelease = {
   ...RELEASE_ARTIFACT,
   releaseNotes: [
-    "Future versions install from inside Help24: tap Update, and Help24 downloads the new version, checks it is the published file, and opens Android's installer",
-    "Photos in your conversation with Help24 fill the screen, and open from your phone after the first time",
-    "Your Profile opens complete, with nothing filling in after it appears",
-    "Includes everything from 1.0.12: the light app icon, the amber notification icon and the splash that follows your phone's theme",
+    "Reply to a message, mark it as read or mute the chat straight from the notification, without opening Help24",
+    "Several chats arrive as one Help24 notification: open it to see each chat's unread messages in order, with the sender's photo, and opening a chat clears its notification",
+    "Post photos open at once, with no loading circle, and download in the background while you browse",
+    "Includes every update to 1.0.13 since it was published",
   ],
 };
 

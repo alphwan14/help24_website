@@ -109,10 +109,11 @@ export interface AndroidRelease {
 export const ANDROID_RELEASE: AndroidRelease = {
   ...RELEASE_ARTIFACT,
   releaseNotes: [
-    "Reply to a message, mark it as read or mute the chat straight from the notification, without opening Help24",
-    "Several chats arrive as one Help24 notification: open it to see each chat's unread messages in order, with the sender's photo, and opening a chat clears its notification",
-    "Post photos open at once, with no loading circle, and download in the background while you browse",
-    "Includes every update to 1.0.13 since it was published",
+    "Sign back in with Google in one tap: when you open sign-in, Help24 offers the Google account you have used with it before, and never signs you in without your tap",
+    "Pinch with two fingers to zoom into a photo, as well as double-tap",
+    "Signing in shows one loader, and your Profile opens complete",
+    "On a slow network, tapping again no longer opens the same page twice or sends a payment or listing twice",
+    "Includes every update to 1.0.14 since it was published",
   ],
 };
 

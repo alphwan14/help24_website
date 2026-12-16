@@ -90,6 +90,7 @@ export function Footer() {
               { href: "/privacy", label: "Privacy" },
               { href: "/terms", label: "Terms" },
               { href: "/support", label: "Support" },
+              { href: "/photo-credits", label: "Photo credits" },
             ].map((l) => (
               <Link
                 key={l.href}

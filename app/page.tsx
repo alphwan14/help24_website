@@ -9,7 +9,6 @@ import { ServiceTiles } from "@/components/landing/ServiceTiles";
 import { KenyaMap } from "@/components/landing/KenyaMap";
 import { CloseBand } from "@/components/landing/CloseBand";
 import { RevealObserver } from "@/components/landing/RevealObserver";
-import { PhotoCredits } from "@/components/landing/PhotoCredits";
 import { pageMetadata } from "@/lib/seo";
 import { SITE, PAYMENTS } from "@/lib/site";
 
@@ -80,7 +79,8 @@ export const metadata = pageMetadata({
  *
  * HONEST BY CONSTRUCTION. Everything sample comes from lib/demo/landing.ts
  * and sits beside a Demo chip. No counts, no timestamps, no live claims.
- * Photographs are slots (lib/photos.ts) until real ones are added.
+ * Photographs fill slots (lib/photos.ts); licensed ones are credited on
+ * /photo-credits, linked from the footer.
  *
  * FIRST PAINT. The hero is server-rendered and never waits on script. Scroll
  * reveals only hide content when script is running and motion is allowed;
@@ -99,7 +99,6 @@ export default function Home() {
         <ServiceTiles />
         <KenyaMap />
         <CloseBand />
-        <PhotoCredits />
       </main>
       <Footer />
       <RevealObserver />

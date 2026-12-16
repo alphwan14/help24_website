@@ -74,6 +74,8 @@ export const NOINDEX_ROUTES: string[] = [
   // The internal design-system parity gallery. Useful to the team, meaningless
   // in a search result, and it was indexable until now.
   "/components",
+  // Licence credits for the homepage photographs. People need it, search does not.
+  "/photo-credits",
   // The post-identity-action landing page. Says one word about an outcome; has
   // no standalone meaning and should never be a search result.
   "/auth/continue",

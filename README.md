@@ -189,7 +189,7 @@ help24_website/
 
 The homepage has slots for real photographs of providers at work, listed with what each should show in `lib/photos.ts`. To add one, save it as `public/photos/<slot id>.jpg` (for example `public/photos/plumber-mombasa.jpg`) and redeploy. No code changes: the slot finds the file at build time and serves it through `next/image`, resized and compressed for each screen. Until then the slot shows an empty frame of the right shape. Only use photos of members who have agreed in writing.
 
-The slots currently hold interim documentary photographs by Kenyan photographers from Wiki Loves Africa on Wikimedia Commons, under CC BY-SA 4.0. Their credits are in `lib/photos.ts` and appear at the foot of the homepage. When you replace a photo with your own, update its `alt` and delete its `credit`.
+The slots currently hold interim documentary photographs by Kenyan photographers from Wiki Loves Africa on Wikimedia Commons, under CC BY-SA 4.0. Their credits are in `lib/photos.ts` and appear on `/photo-credits`, linked from the footer. The licence requires those credits while the photos are on the site. When you replace a photo with your own, update its `alt` and delete its `credit`.
 
 ---
 

@@ -1,9 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { kes } from "@/lib/tokens";
 import { ESCROW } from "@/lib/demo/landing";
-import { PayMarks } from "./PayMarks";
 
 /**
  * The money's path, as four stations on one line.
@@ -45,7 +44,8 @@ const STATIONS = [
   },
 ];
 
-export function EscrowFlow() {
+/** `marks` is the server-rendered PayMarks, shown under the first station. */
+export function EscrowFlow({ marks }: { marks?: ReactNode }) {
   const root = useRef<HTMLOListElement>(null);
   const [progress, setProgress] = useState(1);
 
@@ -132,7 +132,7 @@ export function EscrowFlow() {
               <p className={`mt-2 max-w-md text-body leading-relaxed transition-colors duration-500 ${on ? "text-text-secondary" : "text-text-tertiary"}`}>
                 {s.detail}
               </p>
-              {s.marks ? <PayMarks className="mt-4" /> : null}
+              {s.marks && marks ? <div className="mt-4">{marks}</div> : null}
             </div>
           </li>
         );

@@ -53,9 +53,9 @@ export const PHONE_FEED: DemoRow[] = [
   { kind: "request", category: "Plumbing", title: "Kitchen sink leaking under the cabinet", place: "Nyali, Mombasa", price: 1500 },
   { kind: "offer", category: "Driver", title: "Personal driver, weekdays 7am to 6pm", place: "Kizingo, Mombasa", price: 30000, pricing: "month" },
   { kind: "request", category: "House Cleaning", title: "Deep clean before we move in, 3 bedrooms", place: "Bamburi, Mombasa", price: 0 },
-  { kind: "offer", category: "Electrical", title: "Sockets, lighting and DB board faults", place: "Tudor, Mombasa", price: 800 },
+  { kind: "offer", category: "Electrical", title: "Sockets, lighting and DB board faults", place: "Tudor, Mombasa", price: 700, pricing: "hour" },
   { kind: "job", category: "Gardening", title: "Gardener, two days a week", place: "Shanzu, Mombasa", price: 1000, pricing: "day" },
-  { kind: "offer", category: "Moving Services", title: "House moves with a 3 tonne lorry", place: "Likoni, Mombasa", price: 8500 },
+  { kind: "offer", category: "Moving Services", title: "3 tonne lorry with two movers", place: "Likoni, Mombasa", price: 8500, pricing: "day" },
 ];
 
 /**

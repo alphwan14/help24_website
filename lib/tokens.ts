@@ -469,17 +469,6 @@ export const CHAT = {
 } as const;
 
 /**
- * The payment marks, as their owners print them. Shown only as marks (a logo
- * is exempt from text-contrast rules), always with the rail's name as its
- * accessible label. Swap for the official artwork from each brand kit when
- * Help24 has it.
- */
-export const PAY_MARKS = {
-  mpesa: "#39B54A",
-  airtel: "#E40000",
-} as const;
-
-/**
  * Elevation, per theme.
  *
  * A shadow is not a colour and cannot live in PALETTE, but it is the token

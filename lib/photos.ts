@@ -23,7 +23,11 @@ export type PhotoId =
   | "mover-kisumu"
   | "electrician-nairobi"
   | "driver-mombasa"
-  | "fundi-at-work";
+  | "fundi-at-work"
+  | "service-plumbing"
+  | "service-cleaning"
+  | "service-moving"
+  | "service-electrical";
 
 export interface PhotoSpec {
   /** Alt text, describing the photograph that should be there. */
@@ -71,14 +75,44 @@ export const PHOTOS: Record<PhotoId, PhotoSpec> = {
   },
   /*
    * The full-bleed photograph. Wide on a desktop, tall on a phone, from ONE
-   * file: shoot it landscape with the person in the left half and room on the
-   * right, and `focus` keeps them in frame when a phone crops it to a portrait.
+   * file: shoot it landscape with the person in the RIGHT half, because the
+   * headline sits over the left half. `focus` keeps them in frame when a phone
+   * crops it to a portrait, where the text sits below them over the scrim.
    */
   "fundi-at-work": {
     alt: "A fundi at work on a job in Mombasa",
-    brief: "A fundi at work, wide, person on the left",
+    brief: "A fundi at work, wide, person on the right",
     ratio: "16 / 9",
     min: 2400,
-    focus: "30% 50%",
+    focus: "72% 40%",
+  },
+  /*
+   * The four photographed trades in "What do you need done?". Different
+   * people, places and moments from the rail above, so the page never shows
+   * the same photograph twice. Landscape.
+   */
+  "service-plumbing": {
+    alt: "A plumber replacing a tap in a Kisumu kitchen",
+    brief: "Plumber replacing a tap, Kisumu",
+    ratio: "3 / 2",
+    min: 1600,
+  },
+  "service-cleaning": {
+    alt: "A cleaner mopping a living room floor in Mombasa",
+    brief: "Cleaner in a living room, Mombasa",
+    ratio: "3 / 2",
+    min: 1600,
+  },
+  "service-moving": {
+    alt: "Movers carrying boxes down a stairwell in Nairobi",
+    brief: "Movers on a stairwell, Nairobi",
+    ratio: "3 / 2",
+    min: 1600,
+  },
+  "service-electrical": {
+    alt: "An electrician working on a distribution board in Mombasa",
+    brief: "Electrician at a DB board, Mombasa",
+    ratio: "3 / 2",
+    min: 1600,
   },
 };

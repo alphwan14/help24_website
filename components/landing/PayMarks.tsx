@@ -1,43 +1,57 @@
-import { PAY_MARKS } from "@/lib/tokens";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { PAYMENTS } from "@/lib/site";
 
 /**
- * The two mobile-money rails, as marks.
+ * The two mobile-money rails, as name plates.
  *
- * Typographic stand-ins drawn in each brand's colour on a white plate, which
- * is how both appear on a shop counter in Kenya. They are not the official
- * artwork: when Help24 has the files from the Safaricom and Airtel brand kits,
- * replace the inner text with them and keep the plate and the labels.
+ * OFFICIAL ARTWORK ONLY, OR PLAIN TEXT. A logo drawn by hand in a brand's
+ * colour is an imitation of someone else's trademark, so until Help24 has the
+ * real files each plate carries the rail's name in the site's own text face.
+ * To use the official marks, save them from the Safaricom and Airtel brand
+ * kits as:
+ *
+ *   public/brand/payments/mpesa.svg          (or .png)
+ *   public/brand/payments/airtel-money.svg   (or .png)
+ *
+ * and redeploy. The plate finds the file at build time and shows it instead
+ * of the text, at the plate's height. Server-only for that reason; the escrow
+ * flow receives the rendered plates as a prop.
  *
  * Airtel Money is named ahead of its integration by owner decision; see
  * PAYMENTS in lib/site.ts, which is where that promise is managed.
  */
+
+const RAILS = [
+  { id: "mpesa", name: "M-Pesa" },
+  { id: "airtel-money", name: "Airtel Money" },
+] as const;
+
+function artwork(id: string): string | null {
+  for (const ext of ["svg", "png"]) {
+    if (existsSync(join(process.cwd(), "public", "brand", "payments", `${id}.${ext}`))) {
+      return `/brand/payments/${id}.${ext}`;
+    }
+  }
+  return null;
+}
+
 export function PayMarks({ className = "" }: { className?: string }) {
   return (
     <ul className={`flex flex-wrap items-center gap-3 ${className}`} aria-label={`Pay with ${PAYMENTS.methods}`}>
-      <li
-        className="flex h-11 items-center rounded-button bg-white px-4 shadow-card ring-1 ring-black/5"
-      >
-        <span className="sr-only">M-Pesa</span>
-        <span
-          className="text-[19px] font-extrabold italic tracking-[-0.02em]"
-          style={{ color: PAY_MARKS.mpesa }}
-          aria-hidden
-        >
-          M-PESA
-        </span>
-      </li>
-      <li
-        className="flex h-11 items-center gap-1.5 rounded-button bg-white px-4 shadow-card ring-1 ring-black/5"
-      >
-        <span className="sr-only">Airtel Money</span>
-        <span className="text-[19px] font-bold lowercase tracking-[-0.03em]" style={{ color: PAY_MARKS.airtel }} aria-hidden>
-          airtel
-        </span>
-        <span className="text-[15px] font-semibold lowercase" style={{ color: PAY_MARKS.airtel }} aria-hidden>
-          money
-        </span>
-      </li>
+      {RAILS.map((r) => {
+        const src = artwork(r.id);
+        return (
+          <li key={r.id} className="flex h-11 items-center rounded-button bg-card px-4 ring-1 ring-border">
+            {src ? (
+              // eslint-disable-next-line @next/next/no-img-element -- a small static mark; next/image adds nothing here
+              <img src={src} alt={r.name} className="h-6 w-auto" />
+            ) : (
+              <span className="text-body-lg font-semibold text-text-primary">{r.name}</span>
+            )}
+          </li>
+        );
+      })}
     </ul>
   );
 }

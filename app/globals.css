@@ -121,22 +121,21 @@ html {
 
 /* ── Scroll reveals ───────────────────────────────────────────────────────
  *
- * VISIBLE BY DEFAULT. Content is only hidden when BOTH script is running
- * (the head script stamps `.js`) AND the visitor has not asked for reduced
- * motion. Anything else (no script, a crawler, reduced motion) gets the page
- * as it is. components/landing/RevealObserver.tsx adds `.is-in`.
+ * ONE AUTHORED MOMENT, NOT A HOUSE STYLE. Only the three giant words of
+ * "Nearby. Agreed. Protected." use this (components/landing/Pledge.tsx); the
+ * rest of the page is simply there. The other motion on the page is the
+ * phone's entrance and the scroll-driven escrow flow.
  *
- * One move for the whole site: a short rise and a fade on the exponential
- * ease-out. `--reveal-delay` staggers siblings by a step, never more. */
+ * STARTS VISIBLE. Transform only, never opacity: the words are fully painted
+ * from the first frame, below the fold or not, and rise into place as they
+ * arrive. Applied only when script is running (`.js`, stamped by the head
+ * script) and motion is allowed. RevealObserver adds `.is-in`. */
 @media (prefers-reduced-motion: no-preference) {
   .js [data-reveal]:not(.is-in) {
-    opacity: 0;
-    transform: translate3d(0, 28px, 0);
+    transform: translate3d(0, 0.22em, 0);
   }
   .js [data-reveal] {
-    transition:
-      opacity 700ms cubic-bezier(0.16, 1, 0.3, 1),
-      transform 1000ms cubic-bezier(0.16, 1, 0.3, 1);
+    transition: transform 1100ms cubic-bezier(0.16, 1, 0.3, 1);
     transition-delay: var(--reveal-delay, 0ms);
   }
   /* The hero's phone rises once on load rather than on scroll: it is in view
@@ -148,11 +147,9 @@ html {
 
 @keyframes phone-enter {
   from {
-    opacity: 0;
     transform: translate3d(0, 40px, 0);
   }
   to {
-    opacity: 1;
     transform: none;
   }
 }

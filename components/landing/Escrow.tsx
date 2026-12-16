@@ -3,6 +3,7 @@ import { ESCROW } from "@/lib/demo/landing";
 import { kes } from "@/lib/tokens";
 import { DemoChip } from "@/components/ds/DemoChip";
 import { EscrowFlow } from "./EscrowFlow";
+import { PayMarks } from "./PayMarks";
 
 /**
  * The trust story, as the page's centrepiece: money held until the job is
@@ -21,20 +22,19 @@ export function Escrow() {
         <div className="lg:sticky lg:top-28 lg:self-start">
           <h2
             id="escrow-title"
-            data-reveal
             className="font-display text-[clamp(2.4rem,5.2vw,4.25rem)] font-bold leading-[0.97] tracking-[-0.03em] text-text-primary"
           >
             Your money waits until the job is done.
           </h2>
-          <p data-reveal style={{ ["--reveal-delay" as string]: "80ms" }} className="mt-6 max-w-md text-body-lg leading-relaxed text-text-secondary">
+          <p className="mt-6 max-w-md text-body-lg leading-relaxed text-text-secondary">
             When you pay through Help24, the money does not go straight to the provider. Help24
             holds it, and it is released only when you approve the work.
           </p>
-          <p data-reveal style={{ ["--reveal-delay" as string]: "120ms" }} className="mt-4 max-w-md text-body-lg leading-relaxed text-text-secondary">
+          <p className="mt-4 max-w-md text-body-lg leading-relaxed text-text-secondary">
             If something goes wrong, open a dispute and the money stays put while our team looks at
             what happened.
           </p>
-          <div data-reveal style={{ ["--reveal-delay" as string]: "160ms" }} className="mt-9">
+          <div className="mt-9">
             <Link
               href="/safety"
               className="group inline-flex items-center gap-2.5 rounded-button border border-border-strong px-6 py-3.5 text-body-lg font-semibold text-text-primary transition-[background-color,border-color] duration-200 hover:border-text-primary hover:bg-card"
@@ -52,7 +52,7 @@ export function Escrow() {
             <DemoChip title="A sample job and sample names. The fee rule is the real one." />
             A {kes(ESCROW.job)} job with {ESCROW.provider}, a {ESCROW.trade}
           </p>
-          <EscrowFlow />
+          <EscrowFlow marks={<PayMarks />} />
         </div>
       </div>
     </section>

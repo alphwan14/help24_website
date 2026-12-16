@@ -41,20 +41,18 @@ export function KenyaMap() {
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
         <h2
           id="map-title"
-          data-reveal
           className="max-w-3xl font-display text-[clamp(2.25rem,5.4vw,4rem)] font-bold leading-[0.98] tracking-[-0.03em] text-text-primary"
         >
           Starting in Mombasa, Nairobi and Kisumu.
         </h2>
-        <p data-reveal style={{ ["--reveal-delay" as string]: "80ms" }} className="mt-5 max-w-xl text-body-lg leading-relaxed text-text-secondary">
+        <p className="mt-5 max-w-xl text-body-lg leading-relaxed text-text-secondary">
           Every Kenyan city and all 47 county headquarters are in the app. These three are where we
           are starting, neighbourhood by neighbourhood.
         </p>
 
-        <div className="mt-14 grid items-center gap-14 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-16">
+        <div className="mt-14 grid items-center gap-14 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:gap-14">
           <div
-            data-reveal
-            className="relative mx-auto w-full max-w-[34rem]"
+            className="relative mx-auto w-full max-w-[40rem] lg:max-w-none"
             style={{ aspectRatio: `${KENYA_VIEWBOX.width} / ${KENYA_VIEWBOX.height}` }}
           >
             <svg
@@ -66,10 +64,9 @@ export function KenyaMap() {
               <path
                 d={KENYA_SMOOTH_PATH}
                 className="fill-surface stroke-border-strong"
-                strokeWidth={0.32}
                 strokeLinejoin="round"
                 vectorEffect="non-scaling-stroke"
-                style={{ strokeWidth: 1.25 }}
+                style={{ strokeWidth: 1.5 }}
               />
               {CITIES.map((c) => (
                 <g key={c.id}>
@@ -100,7 +97,7 @@ export function KenyaMap() {
               const all = c.neighbourhoods ?? [];
               const more = all.length - SHOWN;
               return (
-                <div key={c.id} data-reveal style={{ ["--reveal-delay" as string]: `${i * 80}ms` }}>
+                <div key={c.id}>
                   <h3 className="flex items-baseline justify-between gap-4">
                     <span className="font-display text-[clamp(1.6rem,2.8vw,2.15rem)] font-bold tracking-[-0.02em] text-text-primary">
                       {c.name}
@@ -122,7 +119,7 @@ export function KenyaMap() {
               );
             })}
             {OTHER_CITIES.length > 0 ? (
-              <p data-reveal className="text-body text-text-secondary">
+              <p className="text-body text-text-secondary">
                 Also with a page of their own:{" "}
                 {OTHER_CITIES.map((c, i) => (
                   <span key={c.id}>

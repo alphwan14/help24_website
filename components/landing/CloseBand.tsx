@@ -8,7 +8,9 @@ import Link from "next/link";
  * Text on it uses the action's own `on-action` token, so both themes are
  * covered by the token pair rather than by a theme check here.
  *
- * Two paths, said once: get help, or earn. The download is the errand.
+ * Two paths, said once: get help, or earn. The download is the errand, so
+ * its button takes the page colour: the one thing on the band that is not
+ * the band, in either theme.
  */
 export function CloseBand() {
   return (
@@ -18,19 +20,18 @@ export function CloseBand() {
           <div>
             <h2
               id="close-title"
-              data-reveal
               className="font-display text-[clamp(2.6rem,6.6vw,5.25rem)] font-bold leading-[0.95] tracking-[-0.035em]"
             >
               Get Help24 on your phone.
             </h2>
-            <p data-reveal style={{ ["--reveal-delay" as string]: "80ms" }} className="mt-6 max-w-md text-body-lg leading-relaxed opacity-80">
+            <p className="mt-6 max-w-md text-body-lg leading-relaxed opacity-80">
               Free on Android. Post what you need, or offer what you do. It takes a minute to set up.
             </p>
           </div>
-          <div data-reveal style={{ ["--reveal-delay" as string]: "140ms" }} className="flex flex-col gap-4 sm:flex-row sm:items-center lg:justify-end">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-center lg:justify-end">
             <Link
               href="/download"
-              className="group inline-flex items-center justify-center gap-2.5 rounded-button bg-accent px-7 py-4 text-body-lg font-semibold text-on-accent transition-transform duration-300 ease-expo hover:-translate-y-0.5"
+              className="group inline-flex items-center justify-center gap-2.5 rounded-button bg-page px-7 py-4 text-body-lg font-semibold text-text-primary transition-transform duration-300 ease-expo hover:-translate-y-0.5"
             >
               Download for Android
               <svg viewBox="0 0 24 24" width={17} height={17} fill="none" stroke="currentColor" strokeWidth={1.9} strokeLinecap="round" strokeLinejoin="round" aria-hidden className="transition-transform duration-300 ease-expo group-hover:translate-y-0.5">

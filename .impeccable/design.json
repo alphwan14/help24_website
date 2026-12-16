@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T16:54:22.812Z",
+  "title": "Design System: Help24",
+  "extensions": {
+    "colorMeta": {
+      "page": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "canonical": "#FAF9F7",
+        "dark": "#0E1114",
+        "tonalRamp": [
+          "#404346",
+          "#7A7C7D",
+          "#B4B5B5",
+          "#FAF9F7",
+          "#FBFAF8",
+          "#FCFBF9",
+          "#FCFBF9",
+          "#FDFCFA"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Sunken Paper",
+        "canonical": "#F4F2EE",
+        "dark": "#15191D",
+        "tonalRamp": [
+          "#3F4244",
+          "#787979",
+          "#B0B0AE",
+          "#F4F2EE",
+          "#F7F5F2",
+          "#F9F8F5",
+          "#FBFAF7",
+          "#FCFBF9"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Card White",
+        "canonical": "#FFFFFF",
+        "dark": "#1B2024",
+        "tonalRamp": [
+          "#414548",
+          "#7D7F81",
+          "#B8B9BA",
+          "#FFFFFF",
+          "#FEFEFE",
+          "#FEFDFC",
+          "#FEFDFB",
+          "#FDFCFB"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#E3E0D9",
+        "dark": "#2A3035",
+        "tonalRamp": [
+          "#3C3E40",
+          "#707170",
+          "#A4A3A0",
+          "#E3E0D9",
+          "#EBE8E3",
+          "#F1EFEB",
+          "#F7F5F2",
+          "#FAF9F7"
+        ]
+      },
+      "border-strong": {
+        "role": "neutral",
+        "displayName": "Seen Border",
+        "canonical": "#928D83",
+        "dark": "#6E767E",
+        "tonalRamp": [
+          "#2C2E2F",
+          "#4C4C49",
+          "#6C6964",
+          "#928D83",
+          "#B2AEA7",
+          "#CDCAC4",
+          "#E2E0DC",
+          "#F2F1EE"
+        ]
+      },
+      "action": {
+        "role": "primary",
+        "displayName": "Brand Ink",
+        "canonical": "#12161A",
+        "dark": "#F2F4F6",
+        "tonalRamp": [
+          "#12161A",
+          "#12161A",
+          "#12161A",
+          "#12161A",
+          "#595B5D",
+          "#939595",
+          "#C2C3C2",
+          "#E6E5E4"
+        ],
+        "note": "Inverts in dark: near-white fill, dark text."
+      },
+      "on-action": {
+        "role": "primary",
+        "displayName": "Ink On Action",
+        "canonical": "#FFFFFF",
+        "dark": "#0E1114",
+        "tonalRamp": [
+          "#414548",
+          "#7D7F81",
+          "#B8B9BA",
+          "#FFFFFF",
+          "#FEFEFE",
+          "#FEFDFC",
+          "#FEFDFB",
+          "#FDFCFB"
+        ]
+      },
+      "accent": {
+        "role": "secondary",
+        "displayName": "Signboard Amber",
+        "canonical": "#E8A33D",
+        "dark": "#E8A33D",
+        "tonalRamp": [
+          "#3D3221",
+          "#72552A",
+          "#A87933",
+          "#E8A33D",
+          "#EEBE76",
+          "#F4D4A5",
+          "#F8E6CB",
+          "#FBF3E7"
+        ]
+      },
+      "on-accent": {
+        "role": "secondary",
+        "displayName": "Ink On Amber",
+        "canonical": "#12161A",
+        "dark": "#12161A",
+        "tonalRamp": [
+          "#12161A",
+          "#12161A",
+          "#12161A",
+          "#12161A",
+          "#595B5D",
+          "#939595",
+          "#C2C3C2",
+          "#E6E5E4"
+        ]
+      },
+      "primary": {
+        "role": "secondary",
+        "displayName": "Amber Text",
+        "canonical": "#96620A",
+        "dark": "#E8A33D",
+        "tonalRamp": [
+          "#2C2517",
+          "#4D3813",
+          "#6E4B0F",
+          "#96620A",
+          "#B59052",
+          "#CFB78E",
+          "#E3D6BE",
+          "#F3EDE2"
+        ],
+        "note": "Website alias for the app's accentText; also emitted as primary-bright and secondary. Focus ring colour."
+      },
+      "text-primary": {
+        "role": "neutral",
+        "displayName": "Ink Text",
+        "canonical": "#12161A",
+        "dark": "#F2F4F6",
+        "tonalRamp": [
+          "#12161A",
+          "#12161A",
+          "#12161A",
+          "#12161A",
+          "#595B5D",
+          "#939595",
+          "#C2C3C2",
+          "#E6E5E4"
+        ]
+      },
+      "text-secondary": {
+        "role": "neutral",
+        "displayName": "Slate Text",
+        "canonical": "#585F66",
+        "dark": "#A8B0B8",
+        "tonalRamp": [
+          "#202529",
+          "#32373C",
+          "#43494F",
+          "#585F66",
+          "#8A8E92",
+          "#B3B5B7",
+          "#D4D5D5",
+          "#EDECEB"
+        ]
+      },
+      "text-tertiary": {
+        "role": "neutral",
+        "displayName": "Quiet Text",
+        "canonical": "#686F77",
+        "dark": "#868E96",
+        "tonalRamp": [
+          "#23282D",
+          "#393E44",
+          "#4E545B",
+          "#686F77",
+          "#95999E",
+          "#BABDBF",
+          "#D8D9D9",
+          "#EEEEED"
+        ]
+      },
+      "success": {
+        "role": "tertiary",
+        "displayName": "Held-Money Green",
+        "canonical": "#0B7A4B",
+        "dark": "#3DD68C",
+        "tonalRamp": [
+          "#112A24",
+          "#0F4330",
+          "#0D5C3C",
+          "#0B7A4B",
+          "#54A180",
+          "#90C2AB",
+          "#C1DCCE",
+          "#E5EFE9"
+        ],
+        "note": "Also emitted as money."
+      },
+      "info": {
+        "role": "tertiary",
+        "displayName": "Needs-Help Blue",
+        "canonical": "#1F5FBF",
+        "dark": "#7FB0FF",
+        "tonalRamp": [
+          "#15253B",
+          "#183764",
+          "#1B498E",
+          "#1F5FBF",
+          "#628ED1",
+          "#99B5DF",
+          "#C6D5EB",
+          "#E7ECF4"
+        ]
+      },
+      "error": {
+        "role": "tertiary",
+        "displayName": "Urgent Red",
+        "canonical": "#C22B22",
+        "dark": "#FF6B60",
+        "tonalRamp": [
+          "#351A1C",
+          "#611F1E",
+          "#8D2520",
+          "#C22B22",
+          "#D46A63",
+          "#E29E99",
+          "#EEC8C4",
+          "#F7E7E4"
+        ]
+      },
+      "chat-outgoing": {
+        "role": "tertiary",
+        "displayName": "Chat Amber-Brown",
+        "canonical": "#80560C",
+        "dark": "#80560C",
+        "tonalRamp": [
+          "#282317",
+          "#443314",
+          "#5F4310",
+          "#80560C",
+          "#A68853",
+          "#C5B18F",
+          "#DED3BF",
+          "#F1EBE2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display-poster": {
+        "displayName": "Display poster",
+        "purpose": "The three pledge words only."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline and the close band headline."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Escrow stations, city names, service names."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "The paragraph under the hero and full-bleed headlines."
+      },
+      "body-lg": {
+        "displayName": "Body large",
+        "purpose": "Section paragraphs; at 600 for links and button labels."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Supporting lines, neighbourhood lists, Demo captions."
+      },
+      "listing-title": {
+        "displayName": "Listing title",
+        "purpose": "Rebuilt app UI at the app's own sizes."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "The Demo chip only (uppercase)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card",
+        "value": "0 1px 2px rgba(31,26,17,0.05), 0 8px 24px -14px rgba(31,26,17,0.18)",
+        "dark": "0 1px 2px rgba(0,0,0,0.4), 0 8px 24px -12px rgba(0,0,0,0.6)",
+        "purpose": "Primary button at rest, chat bubble."
+      },
+      {
+        "name": "lift",
+        "value": "0 2px 6px rgba(31,26,17,0.07), 0 20px 44px -18px rgba(31,26,17,0.24)",
+        "dark": "0 2px 4px rgba(0,0,0,0.45), 0 16px 40px -16px rgba(0,0,0,0.75)",
+        "purpose": "Phone, Post button, primary button on hover."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Every authored moment and every hover nudge."
+      },
+      {
+        "name": "phone-enter",
+        "value": "translate3d(0,40px,0) to none, 1100ms, ease-expo, 120ms delay, on load",
+        "purpose": "Hero phone entrance. Transform only; starts painted."
+      },
+      {
+        "name": "pledge-reveal",
+        "value": "translate3d(0,0.22em,0) to none, 1100ms, ease-expo, 90ms stagger",
+        "purpose": "The three pledge words, on scroll, only when script runs and motion is allowed. Transform only."
+      },
+      {
+        "name": "escrow-scroll",
+        "value": "line height follows scroll progress (300ms ease-out); stations 500ms colour",
+        "purpose": "Scroll-driven escrow flow; server renders it complete."
+      },
+      {
+        "name": "hover",
+        "value": "200 to 300ms; button lift -2px; arrow nudge 2 to 4px; tile photo scale 1.03 over 700ms",
+        "purpose": "Interaction feedback only."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all durations 0.01ms; every authored moment shows its complete static state",
+        "purpose": "Backstop in app/globals.css plus per-module handling."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone-zoom-sm",
+        "value": "400px"
+      },
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "phone-zoom-xl",
+        "value": "1280px and min-height 860px"
+      },
+      {
+        "name": "container",
+        "value": "72rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one ink action per view (Get Help).",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Get Help <svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14 M12 5l7 7-7 7\"/></svg></a>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;gap:10px;background:var(--action,#12161A);color:var(--on-action,#FFFFFF);font:600 16px/1.5 Inter,system-ui,sans-serif;padding:16px 28px;border-radius:12px;text-decoration:none;box-shadow:var(--shadow-card,0 1px 2px rgba(31,26,17,0.05),0 8px 24px -14px rgba(31,26,17,0.18));transition:transform 300ms cubic-bezier(0.16,1,0.3,1),box-shadow 300ms cubic-bezier(0.16,1,0.3,1)}.ds-btn-primary svg{transition:transform 300ms cubic-bezier(0.16,1,0.3,1)}.ds-btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-lift,0 2px 6px rgba(31,26,17,0.07),0 20px 44px -18px rgba(31,26,17,0.24))}.ds-btn-primary:hover svg{transform:translateX(2px)}.ds-btn-primary:active{transform:none}.ds-btn-primary:focus-visible{outline:2px solid var(--primary-bright,#96620A);outline-offset:3px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined path to detail (How payment protection works).",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#\">How payment protection works <svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14 M12 5l7 7-7 7\"/></svg></a>",
+      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;gap:10px;background:transparent;color:var(--text-primary,#12161A);font:600 16px/1.5 Inter,system-ui,sans-serif;padding:14px 24px;border:1px solid var(--border-strong,#928D83);border-radius:12px;text-decoration:none;transition:background-color 200ms,border-color 200ms}.ds-btn-secondary:hover{border-color:var(--text-primary,#12161A);background:var(--card,#FFFFFF)}.ds-btn-secondary:focus-visible{outline:2px solid var(--primary-bright,#96620A);outline-offset:3px}"
+    },
+    {
+      "name": "Text Link Action",
+      "kind": "button",
+      "description": "The quiet second path beside a primary (Earn with Help24).",
+      "html": "<a class=\"ds-link-action\" href=\"#\">Earn with Help24</a>",
+      "css": ".ds-link-action{display:inline-flex;padding:8px 0;font:600 16px/1.5 Inter,system-ui,sans-serif;color:var(--text-primary,#12161A);text-decoration:underline;text-decoration-color:var(--border-strong,#928D83);text-decoration-thickness:1px;text-underline-offset:6px;transition:text-decoration-color 150ms}.ds-link-action:hover{text-decoration-color:var(--primary,#96620A)}.ds-link-action:focus-visible{outline:2px solid var(--primary-bright,#96620A);outline-offset:3px;border-radius:4px}"
+    },
+    {
+      "name": "Filter Pills",
+      "kind": "chip",
+      "refersTo": "chip-filter-selected",
+      "description": "The app's Discover filters; amber means selected.",
+      "html": "<div class=\"ds-pills\"><span class=\"ds-pill ds-pill--on\">All</span><span class=\"ds-pill\">Requests</span><span class=\"ds-pill\">Offers</span></div>",
+      "css": ".ds-pills{display:flex;gap:6px}.ds-pill{border-radius:999px;padding:9px 15px;font:500 15px/1 Inter,system-ui,sans-serif;color:var(--text-primary,#12161A);border:1px solid var(--border,#E3E0D9)}.ds-pill--on{background:var(--accent,#E8A33D);color:var(--on-accent,#12161A);border-color:transparent}"
+    },
+    {
+      "name": "Demo Chip",
+      "kind": "chip",
+      "refersTo": "demo-chip",
+      "description": "The honesty label beside every sample.",
+      "html": "<span class=\"ds-demo\"><span class=\"ds-demo-dot\"></span>Demo</span>",
+      "css": ".ds-demo{display:inline-flex;align-items:center;gap:6px;background:var(--surface,#F4F2EE);border:1px solid var(--border,#E3E0D9);border-radius:8px;padding:4px 8px;font:600 10px/1.4 Inter,system-ui,sans-serif;letter-spacing:0.05em;text-transform:uppercase;color:var(--text-secondary,#585F66)}.ds-demo-dot{width:6px;height:6px;border-radius:999px;background:var(--text-tertiary,#686F77)}"
+    },
+    {
+      "name": "Discover Listing Row",
+      "kind": "card",
+      "refersTo": "listing-title",
+      "description": "The app's Discover row; the hairline under it is the only divider the system allows.",
+      "html": "<div class=\"ds-row\"><p class=\"ds-row-kind\"><b>Needs help</b> <span>Plumbing</span></p><p class=\"ds-row-title\">Kitchen sink leaking under the cabinet</p><p class=\"ds-row-place\">Nyali, Mombasa</p><p class=\"ds-row-price\">Budget KES 1,500</p></div>",
+      "css": ".ds-row{padding:18px 0;border-bottom:1px solid var(--border,#E3E0D9);font-family:Inter,system-ui,sans-serif;max-width:350px}.ds-row-kind{margin:0;font-size:12.5px;line-height:1.3}.ds-row-kind b{font-weight:600;color:var(--info,#1F5FBF)}.ds-row-kind span{color:var(--text-tertiary,#686F77)}.ds-row-title{margin:4px 0 0;font-size:16px;font-weight:600;line-height:22px;color:var(--text-primary,#12161A)}.ds-row-place{margin:6px 0 0;font-size:13px;line-height:18px;color:var(--text-secondary,#585F66)}.ds-row-price{margin:10px 0 0;font-size:15px;font-weight:600;line-height:20px;font-variant-numeric:tabular-nums;color:var(--text-primary,#12161A)}"
+    },
+    {
+      "name": "Chat Bubble",
+      "kind": "custom",
+      "refersTo": "chat-bubble",
+      "description": "The customer's outgoing message, laid over a photograph.",
+      "html": "<p class=\"ds-bubble\">The kitchen sink has been leaking since this morning. Can someone come today?</p>",
+      "css": ".ds-bubble{max-width:18rem;margin:0;background:#80560C;color:#FFFFFF;border-radius:18px 18px 6px 18px;padding:10px 14px;font:400 15px/20px Inter,system-ui,sans-serif;box-shadow:var(--shadow-card,0 1px 2px rgba(31,26,17,0.05),0 8px 24px -14px rgba(31,26,17,0.18))}"
+    },
+    {
+      "name": "Escrow Station",
+      "kind": "custom",
+      "refersTo": "title",
+      "description": "One lit station of the scroll-driven escrow flow.",
+      "html": "<div class=\"ds-station\"><span class=\"ds-station-disc\"><svg viewBox=\"0 0 24 24\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg></span><div><div class=\"ds-station-head\"><h3>Help24 holds it</h3><span>Held</span></div><p>Neither of you can move it while the work is being done.</p></div></div>",
+      "css": ".ds-station{display:grid;grid-template-columns:32px 1fr;gap:24px;font-family:Inter,system-ui,sans-serif}.ds-station-disc{width:32px;height:32px;border-radius:999px;display:flex;align-items:center;justify-content:center;background:var(--accent,#E8A33D);color:var(--on-accent,#12161A);margin-top:4px}.ds-station-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px}.ds-station h3{margin:0;font:700 1.6rem/1.25 'Bricolage Grotesque',Inter,sans-serif;letter-spacing:-0.02em;color:var(--text-primary,#12161A)}.ds-station-head span{font-weight:600;font-size:16px;color:var(--text-primary,#12161A)}.ds-station p{margin:8px 0 0;font-size:14px;line-height:1.625;color:var(--text-secondary,#585F66);max-width:28rem}"
+    },
+    {
+      "name": "Payment Name Plate",
+      "kind": "custom",
+      "refersTo": "pay-plate",
+      "description": "Mobile-money rail as plain text until official artwork exists.",
+      "html": "<ul class=\"ds-plates\"><li>M-Pesa</li><li>Airtel Money</li></ul>",
+      "css": ".ds-plates{display:flex;gap:12px;list-style:none;margin:0;padding:0}.ds-plates li{display:flex;align-items:center;height:44px;padding:0 16px;border-radius:12px;background:var(--card,#FFFFFF);box-shadow:0 0 0 1px var(--border,#E3E0D9);font:600 16px/1 Inter,system-ui,sans-serif;color:var(--text-primary,#12161A)}"
+    },
+    {
+      "name": "Close Band",
+      "kind": "card",
+      "refersTo": "close-band",
+      "description": "The ink band that ends the page; its download button takes the page colour.",
+      "html": "<section class=\"ds-band\"><h2>Get Help24 on your phone.</h2><a class=\"ds-band-btn\" href=\"#\">Download for Android</a></section>",
+      "css": ".ds-band{background:var(--action,#12161A);color:var(--on-action,#FFFFFF);border-radius:24px;padding:64px 40px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px}.ds-band h2{margin:0;font:700 3rem/0.95 'Bricolage Grotesque',Inter,sans-serif;letter-spacing:-0.035em;max-width:14ch}.ds-band-btn{background:var(--page,#FAF9F7);color:var(--text-primary,#12161A);font:600 16px/1.5 Inter,system-ui,sans-serif;padding:16px 28px;border-radius:12px;text-decoration:none;transition:transform 300ms cubic-bezier(0.16,1,0.3,1)}.ds-band-btn:hover{transform:translateY(-2px)}.ds-band-btn:focus-visible{outline:2px solid var(--primary-bright,#96620A);outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The App, at Poster Scale",
+    "overview": "The website is the Help24 Android app blown up to the size of a page. It uses the app's own world: a warm paper page, white cards, one ink action per view, and amber kept for selection and emphasis. Real app pieces (the Discover listing row, filter pills, the outgoing chat bubble, the Post button, the bottom navigation) are rebuilt in code at the app's logical sizes and set beside display type cut like a painted duka signboard. A visitor should never be able to tell where the app stops and the website starts.\n\nHierarchy comes from type scale and whitespace, not from boxes. Sections change shape instead of repeating one (split hero, sideways rail, full-bleed photograph, oversized words, split flow, two-column index, full-width map, ink band), and the page changes key with a tinted band only where the subject changes, from people to money. Density is low between sections and app-accurate inside the rebuilt UI.\n\nHonesty is a visual rule here, not only a copy rule: everything sample sits beside a visible Demo chip, photographs are labelled empty slots until real ones exist, and payment rails are plain name plates until official artwork exists. Nothing on the page implies live supply.\n\nThis system is established by the homepage (`app/page.tsx` and `components/landing/`). Other routes, and the shared components in `components/ds` and `components/site`, predate it and have not been ported yet; treat them as the older layer, not as evidence of this system.",
+    "keyCharacteristics": [
+      "Light is the default theme; dark is the same token names resolved to the app's dark values.",
+      "One loud thing per view: the ink action fill, which inverts to near-white in dark.",
+      "Amber marks selection, progress and one emphasised word; it never fills a button.",
+      "Two faces: Bricolage Grotesque (opsz axis, 700 to 800) for headings, Inter for everything else.",
+      "Flat surfaces separated by whitespace; soft warm shadows only on the action, the phone and the chat bubble.",
+      "Three authored motion moments, transform only, all of them complete and visible without script."
+    ],
+    "rules": [
+      {
+        "name": "The Ink Action Rule",
+        "body": "The primary action is the action fill, never amber. One per view; a second path is a text link or an outlined button.",
+        "section": "colors"
+      },
+      {
+        "name": "The Amber Is Selection Rule",
+        "body": "Amber as a fill means \"selected\", \"this far\" or \"here\". Amber as words uses Amber Text, and only for one emphasised word per section.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Hex File Rule",
+        "body": "No component writes a hex. Read a Tailwind token class or `var(--token)`; for an absolute that must not follow the theme (brand-ink phone hardware, white on a photograph), read `LIGHT`, `DARK`, `CHAT` or `white` from `lib/tokens.ts`.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Faces Rule",
+        "body": "Bricolage sets headings and the names that act as headings (trades, cities, stations); Inter sets everything else, including every pixel of rebuilt app UI. All display headings track tight (-0.015em to -0.035em) and set leading under 1.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Kicker Rule",
+        "body": "No eyebrow or kicker labels above headings. The only uppercase text on the page is the Demo chip, which is a label on content, not a heading device.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Hairline Rule",
+        "body": "The only divider on the page is the hairline between Discover rows, as in the app. Sections are separated by whitespace and by a change of ground, never by rules.",
+        "section": "layout"
+      },
+      {
+        "name": "The Objects-Only Shadow Rule",
+        "body": "A shadow means \"you can pick this up\". Sections, tiles, plates and lists never carry one.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do give each view exactly one action-fill button; make the second path a text link or outlined button.",
+      "Do use amber as a fill only for selection, progress and location (pills, tab indicator, escrow line, pins), and Amber Text for at most one emphasised word.",
+      "Do rebuild app UI at the app's logical sizes in Inter and scale it as one object, rather than redrawing it at web sizes.",
+      "Do put a Demo chip beside every sample post, message, name or amount.",
+      "Do separate sections with whitespace (the section step, clamp 4.5rem to 8rem) and a change of ground, and give each section its own shape.",
+      "Do keep motion to transform: the phone's entrance (40px rise, 1100ms, expo ease, 120ms delay), the pledge words' rise (0.22em, 1100ms, 90ms stagger) and the scroll-driven escrow flow.",
+      "Do render every state complete on the server and keep that version under reduced motion.",
+      "Do read every colour from a token; hex lives only in `lib/tokens.ts`."
+    ],
+    "donts": [
+      "Don't fill a button with amber.",
+      "Don't draw divider lines between sections, list items or columns; the hairline between Discover rows is the only one.",
+      "Don't put kicker or eyebrow labels above headings.",
+      "Don't start anything at opacity 0 or hide content until script runs.",
+      "Don't use an em dash or a middle dot in visible copy (`tests/clean-copy.test.ts`).",
+      "Don't show stock photography, screenshots with real members, or invented counts, ratings or timestamps.",
+      "Don't draw a payment brand's logo; use the name plate until official artwork is supplied.",
+      "Don't add decorative grids, boxes or gradient atmospheres behind content; the only gradient is the functional scrim under text on a photograph."
+    ]
+  }
+}

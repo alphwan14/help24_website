@@ -21,12 +21,11 @@ export function YourWeek() {
       <div className="mx-auto flex w-full max-w-6xl flex-wrap items-end justify-between gap-x-10 gap-y-5 px-4 sm:px-6 lg:px-8">
         <h2
           id="week-title"
-          data-reveal
           className="font-display text-[clamp(2.25rem,5.4vw,4rem)] font-bold leading-[0.98] tracking-[-0.03em] text-text-primary"
         >
           Sound like your week?
         </h2>
-        <p data-reveal className="flex max-w-sm items-center gap-3 text-body text-text-secondary" style={{ ["--reveal-delay" as string]: "80ms" }}>
+        <p className="flex max-w-sm items-center gap-3 text-body text-text-secondary">
           <DemoChip title="Sample messages and posts. These are not real people or real jobs." />
           Say it the way you would say it. It becomes a post nearby fundis can answer.
         </p>
@@ -47,8 +46,6 @@ export function YourWeek() {
           {WEEK.map((m, i) => (
             <article
               key={m.photo}
-              data-reveal
-              style={{ ["--reveal-delay" as string]: `${Math.min(i, 3) * 70}ms` }}
               className="w-[min(78vw,21rem)] shrink-0 sm:w-[22rem]"
             >
               <div className="relative">

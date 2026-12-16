@@ -31,20 +31,17 @@ export function FullBleed() {
           <div className="mx-auto w-full max-w-6xl px-4 pb-12 sm:px-6 sm:pb-16 lg:px-8 lg:pb-20">
             <h2
               id="earn-title"
-              data-reveal
               className="max-w-3xl font-display text-[clamp(2.4rem,6vw,4.75rem)] font-bold leading-[0.96] tracking-[-0.03em] text-white"
             >
               Have a skill? The work is around the corner.
             </h2>
             <p
-              data-reveal
-              style={{ ["--reveal-delay" as string]: "80ms" }}
               className="mt-5 max-w-xl text-[clamp(1.05rem,1.5vw,1.2rem)] leading-relaxed text-white/85"
             >
               Your offers sit on the same board as everyone else&apos;s. No lead fees, no paying to
               be seen, and you receive the full agreed price when the job is approved.
             </p>
-            <div data-reveal style={{ ["--reveal-delay" as string]: "140ms" }} className="mt-8">
+            <div className="mt-8">
               <Link
                 href="/for-providers"
                 className="group inline-flex items-center gap-2.5 rounded-button bg-white px-6 py-3.5 text-body-lg font-semibold transition-[transform,background-color] duration-300 ease-expo hover:-translate-y-0.5 hover:bg-white/90"

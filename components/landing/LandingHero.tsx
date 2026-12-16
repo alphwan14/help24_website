@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { PAYMENTS } from "@/lib/site";
 import { PHONE_FEED } from "@/lib/demo/landing";
 import { DemoChip } from "@/components/ds/DemoChip";
 import { Glyph } from "@/components/ds/glyphs";
@@ -13,8 +12,9 @@ import { DiscoverScreen, Phone } from "./AppUI";
  * (ink, the app's action fill) and one quiet secondary, as the app has one
  * loud action per screen.
  *
- * The paragraph also says what Help24 IS in plain words, which is the
- * sentence search engines take for the snippet. It stays.
+ * The two lines under it say what Help24 IS in plain words, which is the
+ * sentence search engines take for the snippet. Payment detail lives in the
+ * escrow section, not here.
  */
 export function LandingHero() {
   return (
@@ -26,10 +26,9 @@ export function LandingHero() {
             <br />
             Get it done.
           </h1>
-          <p className="mt-7 max-w-[34rem] text-[clamp(1.05rem,1.6vw,1.2rem)] leading-relaxed text-text-secondary">
-            Help24 is Kenya&apos;s marketplace for local services. Post a job for free, compare
-            offers from people near you and agree the price first. Pay by {PAYMENTS.methods}, and
-            Help24 holds the money until the work is done.
+          <p className="mt-7 max-w-[30rem] text-[clamp(1.05rem,1.6vw,1.2rem)] leading-relaxed text-text-secondary">
+            Help24 is Kenya&apos;s marketplace for local services. Post a job free, agree the price,
+            and your money is held until the work is done.
           </p>
           <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
             <Link

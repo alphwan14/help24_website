@@ -36,13 +36,13 @@ export function Pledge() {
         {LINES.map((l, i) => (
           <div
             key={l.word}
-            data-reveal
-            style={{ ["--reveal-delay" as string]: `${i * 90}ms` }}
             className="grid items-end gap-x-10 gap-y-3 pb-8 last:pb-0 sm:pb-6 lg:grid-cols-[minmax(0,1fr)_17rem]"
           >
             <p
               aria-hidden
-              className={`font-display text-[clamp(3.6rem,14.5vw,11.5rem)] font-extrabold leading-[0.86] tracking-[-0.045em] ${
+              data-reveal
+              style={{ ["--reveal-delay" as string]: `${i * 90}ms` }}
+              className={`font-display text-[clamp(3.6rem,14.5vw,11.5rem)] font-extrabold leading-[0.86] tracking-[-0.035em] ${
                 i === 2 ? "text-primary" : "text-text-primary"
               }`}
             >

@@ -9,6 +9,7 @@ import { ServiceTiles } from "@/components/landing/ServiceTiles";
 import { KenyaMap } from "@/components/landing/KenyaMap";
 import { CloseBand } from "@/components/landing/CloseBand";
 import { RevealObserver } from "@/components/landing/RevealObserver";
+import { PhotoCredits } from "@/components/landing/PhotoCredits";
 import { pageMetadata } from "@/lib/seo";
 import { SITE, PAYMENTS } from "@/lib/site";
 
@@ -98,6 +99,7 @@ export default function Home() {
         <ServiceTiles />
         <KenyaMap />
         <CloseBand />
+        <PhotoCredits />
       </main>
       <Footer />
       <RevealObserver />

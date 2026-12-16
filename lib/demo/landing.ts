@@ -71,8 +71,8 @@ export interface WeekMoment {
 export const WEEK: WeekMoment[] = [
   {
     photo: "plumber-mombasa",
-    message: "The kitchen sink has been leaking since this morning. Can someone come today?",
-    row: { kind: "request", category: "Plumbing", title: "Leaking kitchen sink, needs fixing today", place: "Nyali, Mombasa", price: 1500 },
+    message: "The water pipe outside the house burst this morning. Can someone come today?",
+    row: { kind: "request", category: "Plumbing", title: "Burst water pipe outside the house", place: "Nyali, Mombasa", price: 2500 },
   },
   {
     photo: "cleaner-nairobi",
@@ -81,18 +81,18 @@ export const WEEK: WeekMoment[] = [
   },
   {
     photo: "mover-kisumu",
-    message: "Moving from Kondele to Milimani this weekend. Two rooms of furniture.",
-    row: { kind: "request", category: "Moving Services", title: "Two-room move, Kondele to Milimani", place: "Kondele, Kisumu", price: 0 },
+    message: "Moving from Kisauni to Bamburi this weekend. Two rooms of furniture.",
+    row: { kind: "request", category: "Moving Services", title: "Two-room move, Kisauni to Bamburi", place: "Kisauni, Mombasa", price: 0 },
   },
   {
     photo: "electrician-nairobi",
-    message: "Half the sockets in the house went off after last night's storm.",
-    row: { kind: "request", category: "Electrical", title: "Sockets dead after a power surge", place: "South B, Nairobi", price: 2000 },
+    message: "We are finishing a new room and need the ceiling lights fitted.",
+    row: { kind: "request", category: "Electrical", title: "Fit ceiling lights in a new room", place: "Milimani, Kisumu", price: 3500 },
   },
   {
     photo: "driver-mombasa",
     message: "Looking for a driver for the school run and errands, Monday to Friday.",
-    row: { kind: "job", category: "Driver", title: "Driver for school runs, weekdays", place: "Nyali, Mombasa", price: 30000, pricing: "month" },
+    row: { kind: "job", category: "Driver", title: "Driver for school runs, weekdays", place: "Westlands, Nairobi", price: 30000, pricing: "month" },
   },
 ];
 

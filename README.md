@@ -70,7 +70,7 @@ These run through the whole codebase.
 | Framework | Next.js 14 (App Router), React 18 |
 | Language | TypeScript (strict) |
 | Styling | Tailwind CSS 3, driven by generated CSS custom properties |
-| Fonts | Poppins via `next/font` (self-hosted at build time) |
+| Fonts | Inter (text, as in the app) and Bricolage Grotesque (headlines), via `next/font`, self-hosted at build time |
 | Identity | Firebase Auth web SDK, used only on `/auth/*` |
 | Social cards | `next/og` on the edge runtime |
 | Tooling | ESLint (`next/core-web-vitals`), `sharp`, `qrcode` |
@@ -181,7 +181,13 @@ help24_website/
 - **Two themes, one set of classes.** Light and dark are just different values for the same custom properties. `bg-card` compiles once and resolves per theme, so there are no duplicated `dark:` variants, and opacity modifiers such as `bg-primary/10` keep working.
 - **Three theme states.** Visitors can follow the system setting or force light or dark. A roughly 300-byte blocking script in `<head>` applies an explicit choice before first paint, so there is no flash of the wrong theme. It is the only inline script on the site.
 - **A shared type scale.** Headings, body and label sizes are defined once in the Tailwind config.
+- **Two faces.** Inter for text, because the app ships it; Bricolage Grotesque for headlines only (`font-display`).
+- **The homepage is the app at poster scale.** `components/landing/AppUI.tsx` rebuilds the app's Discover screen, listing row and chat bubble from the same tokens, so the hero phone follows the site's theme the way the app follows the phone's. Its sample content is in `lib/demo/landing.ts` and always sits beside a Demo chip.
 - **Parity with the app.** The primitives in `components/ds/` deliberately mirror the Flutter app's cards, badges and chips. Where one differs from its app counterpart, the component's comments say why. The noindex `/components` route renders them side by side for checking against the phone.
+
+### Photographs
+
+The homepage has slots for real photographs of providers at work, listed with what each should show in `lib/photos.ts`. To add one, save it as `public/photos/<slot id>.jpg` (for example `public/photos/plumber-mombasa.jpg`) and redeploy. No code changes: the slot finds the file at build time and serves it through `next/image`, resized and compressed for each screen. Until then the slot shows an empty frame of the right shape. Only use photos of members who have agreed in writing.
 
 ---
 
@@ -260,7 +266,7 @@ The site deploys to **Vercel** and is served at the canonical domain **[help24.c
 ## Credits
 
 - Kenya boundary data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, available under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/), via [georgique/world-geojson](https://github.com/georgique/world-geojson). Simplified for display.
-- [Poppins](https://fonts.google.com/specimen/Poppins) by Indian Type Foundry, under the SIL Open Font License.
+- [Inter](https://fonts.google.com/specimen/Inter) by Rasmus Andersson and [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) by Mathieu Triay, both under the SIL Open Font License.
 
 ## Team
 

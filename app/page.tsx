@@ -1,11 +1,14 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { Hero } from "@/components/site/Hero";
-import { Situations } from "@/components/site/Situations";
-import { Trust } from "@/components/site/Trust";
-import { AppShowcase } from "@/components/site/AppShowcase";
-import { Explore } from "@/components/site/Explore";
-import { Close } from "@/components/site/Close";
+import { LandingHero } from "@/components/landing/LandingHero";
+import { YourWeek } from "@/components/landing/YourWeek";
+import { FullBleed } from "@/components/landing/FullBleed";
+import { Pledge } from "@/components/landing/Pledge";
+import { Escrow } from "@/components/landing/Escrow";
+import { ServiceTiles } from "@/components/landing/ServiceTiles";
+import { KenyaMap } from "@/components/landing/KenyaMap";
+import { CloseBand } from "@/components/landing/CloseBand";
+import { RevealObserver } from "@/components/landing/RevealObserver";
 import { pageMetadata } from "@/lib/seo";
 import { SITE, PAYMENTS } from "@/lib/site";
 
@@ -57,60 +60,47 @@ export const metadata = pageMetadata({
 /**
  * The homepage.
  *
- * THREE STORYTELLING MOMENTS AND TWO THINGS THAT SUPPORT THEM. Not eight
- * sections; not one section per fact.
+ * THE APP, AT POSTER SCALE. Every section uses the app's own tokens and
+ * rebuilt app components (components/landing/AppUI.tsx), and each has its own
+ * shape, so the page never settles into hero, three cards, grid, CTA:
  *
- *   Hero         Watch Help24 work.      need → nearby → offers → choose → paid
- *   Situations   Is it for me?           six lines from your own week, each
- *                                        playing a miniature of the same loop
- *   Trust        Why is it safe?         nearby · agreed · protected, as three
- *                                        full-width acts, the last one being
- *                                        the money itself moving
- *   AppShowcase  What do I actually get? one phone, four real screens
- *   Close        What can I do today?    a date, one field, and the fork
+ *   LandingHero   split      the promise beside the app's Discover screen
+ *   YourWeek      sideways   a rail of messages on photographs, each with the
+ *                            post it becomes
+ *   FullBleed     edge to    one photograph, the provider's side of the deal
+ *                 edge
+ *   Pledge        oversized  "Nearby. Agreed. Protected." at page width
+ *   Escrow        split      the money's path, lit as it scrolls (#escrow)
+ *   ServiceTiles  two        twelve trades as a typographic index
+ *                 columns
+ *   KenyaMap      full       the three cities and their neighbourhoods
+ *                 width
+ *   CloseBand     band       download, or earn
  *
- * WHAT WAS CONSOLIDATED, AND WHY. The previous version ran eight sections that
- * between them told the marketplace loop five times: the hero played it, a
- * living board showed cards from it, situations named jobs in it, a trust triad
- * asserted it and a payment section animated the end of it. Each was good on its
- * own; together they were the same argument, restated, and a visitor who had
- * understood it by the second telling spent three more scrolls being told again.
+ * HONEST BY CONSTRUCTION. Everything sample comes from lib/demo/landing.ts
+ * and sits beside a Demo chip. No counts, no timestamps, no live claims.
+ * Photographs are slots (lib/photos.ts) until real ones are added.
  *
- *   Marketplace (the drifting board)  → its job was breadth, which the six
- *                                       situations do better; its category line
- *                                       and /services link moved into Situations
- *   MoneyFlow (the payment section)   → became the third act of Trust, which is
- *                                       where the promise was always heading.
- *                                       Keeps the `#escrow` anchor
- *   DualCta                           → merged into Close; it was repeating the
- *                                       hero's two buttons a screen later
- *
- * Nothing was deleted. The page stopped saying things twice.
- *
- * FIRST PAINT. The hero renders its markup on the server; every timed module is
- * inert until it scrolls into view, and none of them run at all under
- * `prefers-reduced-motion`, which gets a complete static build of each.
+ * FIRST PAINT. The hero is server-rendered and never waits on script. Scroll
+ * reveals only hide content when script is running and motion is allowed;
+ * see app/globals.css.
  */
 export default function Home() {
   return (
     <>
       <Header />
       <main id="main">
-        <Hero />
-        <Situations />
-        <Trust />
-        <AppShowcase />
-        {/*
-          The one navigational section. Everything above it is the story and
-          converges on a single action; this is where a visitor who wants to
-          check their trade or their town first can leave the page usefully —
-          and the only route from the homepage into the service and location
-          tiers that does not go through the header or the footer.
-        */}
-        <Explore />
-        <Close />
+        <LandingHero />
+        <YourWeek />
+        <FullBleed />
+        <Pledge />
+        <Escrow />
+        <ServiceTiles />
+        <KenyaMap />
+        <CloseBand />
       </main>
       <Footer />
+      <RevealObserver />
     </>
   );
 }

@@ -457,6 +457,29 @@ export function cardMoneyLabel(
 
 
 /**
+ * The chat bubble a customer sends, from `ChatColors` in tokens.dart.
+ *
+ * The same in both themes in the app (`outgoing` is identical in light and
+ * dark), so it is a constant here rather than a themed token. White on it
+ * measures 6.45:1.
+ */
+export const CHAT = {
+  outgoing: "#80560C",
+  onOutgoing: "#FFFFFF",
+} as const;
+
+/**
+ * The payment marks, as their owners print them. Shown only as marks (a logo
+ * is exempt from text-contrast rules), always with the rail's name as its
+ * accessible label. Swap for the official artwork from each brand kit when
+ * Help24 has it.
+ */
+export const PAY_MARKS = {
+  mpesa: "#39B54A",
+  airtel: "#E40000",
+} as const;
+
+/**
  * Elevation, per theme.
  *
  * A shadow is not a colour and cannot live in PALETTE, but it is the token

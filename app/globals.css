@@ -94,13 +94,78 @@
  */
 *:focus-visible {
   outline: 2px solid var(--primary-bright);
-  outline-offset: 2px;
+  outline-offset: 3px;
+}
+
+/* Inline text links get a little room of their own, so the ring does not sit
+   on the glyphs. Not applied to every element: setting a radius here used to
+   square off pill buttons the moment they took focus, because the outline
+   follows the element's own corners in every current engine. */
+a:not([class*="rounded"]):focus-visible {
   border-radius: 4px;
 }
 
+/* The browser surfaces carry the brand too: selection is the amber crossbar
+   at a tint that keeps ink text legible on it, and the caret is the accent
+   that already reads on both grounds. */
 ::selection {
-  background: var(--primary);
-  color: #fff;
+  background: rgb(var(--accent-rgb) / 0.38);
+  color: var(--text-primary);
+}
+
+html {
+  caret-color: var(--primary);
+  scrollbar-color: rgb(var(--border-strong-rgb) / 0.7) transparent;
+  accent-color: var(--primary);
+}
+
+/* ── Scroll reveals ───────────────────────────────────────────────────────
+ *
+ * VISIBLE BY DEFAULT. Content is only hidden when BOTH script is running
+ * (the head script stamps `.js`) AND the visitor has not asked for reduced
+ * motion. Anything else (no script, a crawler, reduced motion) gets the page
+ * as it is. components/landing/RevealObserver.tsx adds `.is-in`.
+ *
+ * One move for the whole site: a short rise and a fade on the exponential
+ * ease-out. `--reveal-delay` staggers siblings by a step, never more. */
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-reveal]:not(.is-in) {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0);
+  }
+  .js [data-reveal] {
+    transition:
+      opacity 700ms cubic-bezier(0.16, 1, 0.3, 1),
+      transform 1000ms cubic-bezier(0.16, 1, 0.3, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  /* The hero's phone rises once on load rather than on scroll: it is in view
+     from the first frame, so an observer would only add a frame of delay. */
+  .phone-enter {
+    animation: phone-enter 1100ms cubic-bezier(0.16, 1, 0.3, 1) 120ms both;
+  }
+}
+
+@keyframes phone-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Horizontal scrollers: snap to a card, and let the first card line up with
+   the page's own left edge rather than the viewport's. */
+.snap-rail {
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--rail-pad, 1rem);
+  overscroll-behavior-x: contain;
+}
+.snap-rail > * {
+  scroll-snap-align: start;
 }
 
 /* ── Platform-aware download page ──────────────────────────────────────────
@@ -318,5 +383,27 @@
   }
   :root:not([data-theme="dark"]) .brand-on-dark {
     display: none;
+  }
+}
+
+/* The hero phone is drawn at the app's logical size (412 px with its frame)
+   and scaled as one object. `zoom` rather than a transform, so the box it
+   takes up in the layout scales with it. */
+.phone-scale {
+  zoom: 0.7;
+}
+@media (min-width: 400px) {
+  .phone-scale {
+    zoom: 0.78;
+  }
+}
+@media (min-width: 1024px) {
+  .phone-scale {
+    zoom: 0.86;
+  }
+}
+@media (min-width: 1280px) and (min-height: 860px) {
+  .phone-scale {
+    zoom: 0.94;
   }
 }

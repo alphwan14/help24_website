@@ -40,6 +40,8 @@ const config: Config = {
       borderRadius,
       fontFamily: {
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
+        // Headlines only. See the note on `display` in app/layout.tsx.
+        display: ["var(--font-display)", "var(--font-sans)", "system-ui", "sans-serif"],
       },
       fontSize: {
         /* Headings: H1 32/700, H2 28/600, H3 24/600, H4 20/600, H5 18/600 */
@@ -101,6 +103,8 @@ const config: Config = {
       transitionTimingFunction: {
         spring: "cubic-bezier(0.22, 1.4, 0.36, 1)",
         out: "cubic-bezier(0.2, 0.8, 0.2, 1)",
+        // Exponential ease-out: fast start, long settle. Every reveal uses it.
+        expo: "cubic-bezier(0.16, 1, 0.3, 1)",
       },
       keyframes: {
         "board-drift": {

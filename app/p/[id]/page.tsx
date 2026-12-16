@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props) {
   const card = await loadProviderCard(id);
   // A person's card is for the people they hand it to — never a search result.
   return pageMetadata({
-    // The layout's title template adds " · Help24".
+    // The layout's title template adds " | Help24".
     title: card ? `${card.name}, ${card.profession}` : "Provider",
     description: card
       ? `See ${card.name}'s profile and message them on Help24.`

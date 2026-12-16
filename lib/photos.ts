@@ -12,8 +12,9 @@
  * photographers, from the Wiki Loves Africa 2017 "People at work" contest on
  * Wikimedia Commons, all CC BY-SA 4.0. They are cropped to each slot's shape.
  * The licence allows commercial use on two conditions this site meets:
- * every photo is credited with a link and the licence (components/landing/
- * PhotoCredits.tsx), and the cropped files are shared under the same licence.
+ * every photo is credited with a link and the licence on /photo-credits
+ * (app/photo-credits/page.tsx, linked from every page's footer), and the
+ * cropped files are shared under the same licence.
  * The people in them are not Help24 members and the site never says they are:
  * the cards they sit beside are labelled Demo. Replace them with Help24's own
  * photographs, taken with consent, as soon as those exist.

@@ -27,7 +27,7 @@ const OG_IMAGE = {
  * own page must call this, and `tests/metadata.test.ts` checks that none has
  * been missed.
  *
- * TITLES ARE INTENT-FIRST. The root layout appends `· Help24`, so the string
+ * TITLES ARE INTENT-FIRST. The root layout appends `| Help24`, so the string
  * passed here should lead with what the page is about rather than with the
  * brand. "Plumbers in Mombasa" beats "Mombasa · Services" because the first
  * three words are the ones a person scans in a result list, and they are also

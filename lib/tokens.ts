@@ -457,6 +457,18 @@ export function cardMoneyLabel(
 
 
 /**
+ * The chat bubble a customer sends, from `ChatColors` in tokens.dart.
+ *
+ * The same in both themes in the app (`outgoing` is identical in light and
+ * dark), so it is a constant here rather than a themed token. White on it
+ * measures 6.45:1.
+ */
+export const CHAT = {
+  outgoing: "#80560C",
+  onOutgoing: "#FFFFFF",
+} as const;
+
+/**
  * Elevation, per theme.
  *
  * A shadow is not a colour and cannot live in PALETTE, but it is the token

@@ -24,7 +24,8 @@ function files(dir: string): string[] {
 test("no em dash or middle dot in visible copy", () => {
   const found: string[] = [];
   for (const f of ["app", "components", "lib"].flatMap(files)) {
-    if (ALLOW.has(f)) continue;
+    // `join` gives backslashes on Windows; the allowlist is written with "/".
+    if (ALLOW.has(f.replace(/\\/g, "/"))) continue;
     const src = readFileSync(f, "utf8");
     if (!/[—·]/.test(src)) continue;
     const sf = ts.createSourceFile(f, src, ts.ScriptTarget.Latest, true, f.endsWith("x") ? ts.ScriptKind.TSX : ts.ScriptKind.TS);

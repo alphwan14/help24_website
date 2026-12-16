@@ -29,8 +29,12 @@ export type ThemeChoice = "system" | "light" | "dark";
  * something that will not exist yet, and must not throw. Private-mode Safari
  * makes `localStorage` itself throw on access, hence the try/catch around a
  * read that looks like it cannot fail.
+ *
+ * It also stamps `js` on <html>. Scroll reveals hide content until it is in
+ * view, and that is only safe when script is running to show it again: without
+ * this class, `[data-reveal]` content is simply visible (see globals.css).
  */
-const SCRIPT = `try{var t=localStorage.getItem("${THEME_STORAGE_KEY}");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t)}}catch(e){}`;
+const SCRIPT = `document.documentElement.classList.add("js");try{var t=localStorage.getItem("${THEME_STORAGE_KEY}");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t)}}catch(e){}`;
 
 export function ThemeScript() {
   return <script dangerouslySetInnerHTML={{ __html: SCRIPT }} />;

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Bricolage_Grotesque, Inter } from "next/font/google";
 import "./globals.css";
 import "./design-system.css";
 import { SITE } from "@/lib/site";
@@ -26,11 +26,30 @@ const inter = Inter({
   display: "swap",
 });
 
+/**
+ * The display face: Bricolage Grotesque, for headlines only.
+ *
+ * Inter stays the text face because the app ships it, and the site has to read
+ * as the same product. Inter at poster size, though, is just a bigger UI label.
+ * Bricolage at its large optical size has the heavy, slightly condensed
+ * character of a painted duka signboard, which is the street Help24 lives on.
+ *
+ * Variable, one file, latin only. The `opsz` axis is what makes it change
+ * character as it grows; `wdth` is left out because nothing uses it and it
+ * would nearly double the download.
+ */
+const display = Bricolage_Grotesque({
+  subsets: ["latin"],
+  axes: ["opsz"],
+  variable: "--font-display",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: `${SITE.name} — ${SITE.tagline}`,
-    template: `%s · ${SITE.name}`,
+    default: `${SITE.name}: ${SITE.tagline}`,
+    template: `%s | ${SITE.name}`,
   },
   description: SITE.description,
   applicationName: SITE.name,
@@ -40,7 +59,7 @@ export const metadata: Metadata = {
     siteName: SITE.siteName,
     locale: "en_KE",
     url: SITE.url,
-    title: `${SITE.name} — ${SITE.tagline}`,
+    title: `${SITE.name}: ${SITE.tagline}`,
     description: SITE.description,
     // The OPAQUE rendition. Social clients composite a transparent PNG onto
     // a background of their own choosing — white in one client, near-black in
@@ -51,7 +70,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: `${SITE.name} — ${SITE.tagline}`,
+    title: `${SITE.name}: ${SITE.tagline}`,
     description: SITE.description,
     images: ["/help24-icon-bleed.png"],
   },
@@ -87,7 +106,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en-KE" className={inter.variable} suppressHydrationWarning>
+    <html lang="en-KE" className={`${inter.variable} ${display.variable}`} suppressHydrationWarning>
       <head>
         {/*
           The design tokens, as CSS custom properties, generated from

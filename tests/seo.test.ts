@@ -473,6 +473,7 @@ test("no user-facing copy names M-Pesa without Airtel Money", () => {
     ["components/site/AppShowcase.tsx", "alt text describing a screenshot of a real payment screen"],
     ["components/site/Hero.tsx", "comments quoting the old snippet and the old bullet"],
     ["components/download/OfficialDownloadNotice.tsx", "comment on repackaging risk"],
+    ["components/landing/PayMarks.tsx", "one mark per rail, each named on its own; both always render together"],
   ]);
 
   const root = new URL("../", import.meta.url);
